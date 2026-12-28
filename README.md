@@ -37,18 +37,6 @@ Open to remote international roles.
 
 ## Experience
 
-**CEO** · [Avos](https://useavos.app) — multi-country payroll platform
-
-- Architected a multi-tenant payroll platform with payroll and tax engines for 14 countries, available in 5 languages
-- Structured it as a Turborepo monorepo of 8 apps: Next.js 16 web app, AdonisJS API, Expo mobile app, a separate content service and workers for email, payments, invoicing and push notifications
-- Designed an event-driven architecture: the API answers synchronously and hands slow work (SMTP, payment webhooks, tax authorities) to workers through BullMQ queues on Redis, so a slow third party never blocks the API
-- Set up PostgreSQL with a write primary and read replicas, plus private S3 storage with per-tenant keys and HMAC-signed URLs
-- Built the production infrastructure as code: Kubernetes on DigitalOcean with Terraform and Helm, HPA autoscaling, ingress-nginx with cert-manager TLS, observability with Grafana, Loki and Prometheus, and a local production simulation on kind
-- Built provider-agnostic billing (Stripe and Paddle as Merchant of Record) with dunning (grace period → block) and automated Brazilian e-invoice (NFS-e) issuance
-- Added LLM features on Anthropic, OpenAI and DeepSeek, with per-provider usage and cost tracking in the admin
-- Shipped the employee mobile app: clock-in with geolocation and selfie, payslips and vacations, with push via Web Push and Expo
-- Implemented SEO, AEO and GEO: llms.txt, Markdown served on the same URL via the Accept header, a public OpenAPI spec, JSON-LD, sitemap with hreflang and a nightly SEO monitor that checks the sitemap against Google's index
-
 **CTO & Co-Founder** · [Burh](https://burh.com.br) — HR tech platform · <sub>Jan 2020 – Present</sub>
 
 - Rebuilt Burh's core products from scratch on my own, including the candidate-facing job application platform, with performance as the main goal and SOLID / Clean Architecture underneath
@@ -60,6 +48,18 @@ Open to remote international roles.
 - Leading the rebuild of the iOS and Android app with React Native and Expo, with EAS builds and Firebase Crashlytics
 - Built GitHub Actions pipelines across the repos: build, test and E2E checks, i18n and changeset checks, and an automated AI pre-code review before human review
 - Integrated with Indeed, LinkedIn and several other ATS and job platforms
+
+**CEO** · [Avos](https://useavos.app) — multi-country payroll platform
+
+- Architected a multi-tenant payroll platform with payroll and tax engines for 14 countries, available in 5 languages
+- Structured it as a Turborepo monorepo of 8 apps: Next.js 16 web app, AdonisJS API, Expo mobile app, a separate content service and workers for email, payments, invoicing and push notifications
+- Designed an event-driven architecture: the API answers synchronously and hands slow work (SMTP, payment webhooks, tax authorities) to workers through BullMQ queues on Redis, so a slow third party never blocks the API
+- Set up PostgreSQL with a write primary and read replicas, plus private S3 storage with per-tenant keys and HMAC-signed URLs
+- Built the production infrastructure as code: Kubernetes on DigitalOcean with Terraform and Helm, HPA autoscaling, ingress-nginx with cert-manager TLS, observability with Grafana, Loki and Prometheus, and a local production simulation on kind
+- Built provider-agnostic billing (Stripe and Paddle as Merchant of Record) with dunning (grace period → block) and automated Brazilian e-invoice (NFS-e) issuance
+- Added LLM features on Anthropic, OpenAI and DeepSeek, with per-provider usage and cost tracking in the admin
+- Shipped the employee mobile app: clock-in with geolocation and selfie, payslips and vacations, with push via Web Push and Expo
+- Implemented SEO, AEO and GEO: llms.txt, Markdown served on the same URL via the Accept header, a public OpenAPI spec, JSON-LD, sitemap with hreflang and a nightly SEO monitor that checks the sitemap against Google's index
 
 **CEO** · [Weldfold](https://weldfold.app) — 3D design app for turbo manifolds, headers and exhausts
 
