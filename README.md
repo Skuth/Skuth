@@ -59,6 +59,15 @@ Open to remote international roles.
 - Built GitHub Actions pipelines across the repos: build, test and E2E checks, i18n and changeset checks, and an automated AI pre-code review before human review
 - Integrated with Indeed, LinkedIn and several other ATS and job platforms
 
+**Creator** · [Weldfold](https://weldfold.app) — 3D design app for turbo manifolds, headers and exhausts
+
+- Built a browser-based 3D editor for equal-length turbo manifolds, headers, exhaust lines and charge piping with Next.js 16, TypeScript, three.js and React Three Fiber
+- Wrote the least-squares solver that routes every runner at the same length, running in a web worker so the editor never blocks
+- Turned the 3D model into files for the shop: full-size PDF paper templates, cut lists in CSV, flange DXF for laser or plasma and STL supports for 3D printing
+- Set up PostgreSQL with full-text search, and email and payment workers through BullMQ queues on Redis
+- Built billing on Paddle as Merchant of Record, with one-time project unlocks and subscriptions
+- Shipped it in 4 languages, with SEO and GEO: llms.txt, JSON-LD and sitemap with hreflang
+
 <br/>
 
 ## Stack
